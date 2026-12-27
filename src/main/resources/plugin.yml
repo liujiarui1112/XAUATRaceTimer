@@ -1,0 +1,13 @@
+name: XAUATRaceTimer
+version: 1.0.0
+main: cn.xauat.racetimer.XauatRaceTimer
+api-version: '26.2'
+description: Ordered cuboid checkpoints and per-player race timing
+commands:
+  xauatrace:
+    description: 配置计时路线
+    permission: xauatracetimer.admin
+permissions:
+  xauatracetimer.admin:
+    description: 配置区域和计时路线
+    default: op

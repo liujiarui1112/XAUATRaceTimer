@@ -1,0 +1,6 @@
+* -text
+*.jar binary
+*.java diff=java
+*.md diff
+*.xml diff
+*.yml diff
