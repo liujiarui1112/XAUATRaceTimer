@@ -6,6 +6,8 @@
 
 [下载本版](https://github.com/liujiarui1112/XAUATRaceTimer/releases/tag/v1.0.0) · [全部版本](https://github.com/liujiarui1112/XAUATRaceTimer/releases) · [更新记录](CHANGELOG.md) · [SHA-256](SHA256SUMS.txt)
 
+[安装与使用说明](docs/v1.0.0/guide.md)
+
 ## 本版内容
 
 支持长方体起点、顺序检查点与终点，实时判断错序并按玩家独立计时。
